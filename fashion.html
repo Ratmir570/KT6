@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRI-O MEN — Мужская коллекция (CSS Grid)</title>
+    <link rel="stylesheet" href="fashion.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-grid">
+            <a href="#" class="logo">TRI-O<span>.</span></a>
+            <nav class="nav">
+                <a href="#" class="active">Главная</a>
+                <a href="#categories">Категории</a>
+                <a href="#products">Каталог</a>
+                <a href="#promo">Акции</a>
+                <a href="#blog">Журнал</a>
+            </nav>
+            <div class="header-actions">
+                <button type="button" aria-label="Поиск">🔍</button>
+                <button type="button" aria-label="Избранное">♡</button>
+                <button type="button" aria-label="Корзина">🛍️ <span class="badge">2</span></button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="subtitle">Мужская коллекция 2026</span>
+                <h1>Характер и стиль в каждой детали</h1>
+                <p>Базовый мужской гардероб, строгая классика и уличный кэжуал из премиальных материалов на каждый день.</p>
+                <a href="#products" class="btn btn-dark">Смотреть каталог</a>
+            </div>
+            <div class="hero-image">
+                <img src="img/hero.jpg" alt="Мужская коллекция">
+            </div>
+        </div>
+    </section>
+
+    <section id="categories" class="section container">
+        <div class="categories-grid">
+            <div class="cat-card cat-large">
+                <img src="img/coat.jpg" alt="Верхняя одежда">
+                <div class="cat-info"><h3>Верхняя одежда</h3><a href="#products">Перейти →</a></div>
+            </div>
+            <div class="cat-card">
+                <img src="img/hoodie.jpg" alt="Casual и Street">
+                <div class="cat-info"><h3>Casual и Street</h3><a href="#products">Перейти →</a></div>
+            </div>
+            <div class="cat-card">
+                <img src="img/watch.jpg" alt="Часы и аксессуары">
+                <div class="cat-info"><h3>Часы и аксессуары</h3><a href="#products">Перейти →</a></div>
+            </div>
+            <div class="cat-card cat-wide">
+                <img src="img/shoes.jpg" alt="Кроссовки и ботинки">
+                <div class="cat-info"><h3>Кроссовки и ботинки</h3><a href="#products">Перейти →</a></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="section container">
+        <div class="section-header">
+            <h2>Популярное для мужчин</h2>
+            <p>Выбор покупателей в этом месяце</p>
+        </div>
+
+        <div class="products-grid">
+            <article class="product-card">
+                <div class="product-img"><span class="tag">New</span><img src="img/coat.jpg" alt="Пальто"><button type="button" class="add-to-cart">В корзину</button></div>
+                <div class="product-meta"><span class="category">Верхняя одежда</span><h4>Драповое пальто Classic</h4><p class="price">12 900 ₽</p></div>
+            </article>
+            <article class="product-card">
+                <div class="product-img"><img src="img/hoodie.jpg" alt="Худи"><button type="button" class="add-to-cart">В корзину</button></div>
+                <div class="product-meta"><span class="category">Толстовки</span><h4>Худи Heavyweight Black</h4><p class="price">4 600 ₽</p></div>
+            </article>
+            <article class="product-card">
+                <div class="product-img"><span class="tag sale">-20%</span><img src="img/denim.jpg" alt="Джинсовка"><button type="button" class="add-to-cart">В корзину</button></div>
+                <div class="product-meta"><span class="category">Деним</span><h4>Джинсовая куртка Vintage</h4><p class="price">5 900 ₽ <del>7 400 ₽</del></p></div>
+            </article>
+            <article class="product-card">
+                <div class="product-img"><img src="img/shirt.jpg" alt="Рубашка"><button type="button" class="add-to-cart">В корзину</button></div>
+                <div class="product-meta"><span class="category">Рубашки</span><h4>Хлопковая рубашка Oxford</h4><p class="price">3 800 ₽</p></div>
+            </article>
+            <article class="product-card">
+                <div class="product-img"><img src="img/watch.jpg" alt="Часы"><button type="button" class="add-to-cart">В корзину</button></div>
+                <div class="product-meta"><span class="category">Аксессуары</span><h4>Хронограф на кожаном ремне</h4><p class="price">9 500 ₽</p></div>
+            </article>
+            <article class="product-card">
+                <div class="product-img"><span class="tag">Hit</span><img src="img/bag.jpg" alt="Рюкзак"><button type="button" class="add-to-cart">В корзину</button></div>
+                <div class="product-meta"><span class="category">Сумки</span><h4>Городской рюкзак Urban</h4><p class="price">5 200 ₽</p></div>
+            </article>
+            <article class="product-card">
+                <div class="product-img"><img src="img/shoes.jpg" alt="Кеды"><button type="button" class="add-to-cart">В корзину</button></div>
+                <div class="product-meta"><span class="category">Обувь</span><h4>Кеды на высокой подошве</h4><p class="price">6 400 ₽</p></div>
+            </article>
+            <article class="product-card">
+                <div class="product-img"><img src="img/glasses.jpg" alt="Очки"><button type="button" class="add-to-cart">В корзину</button></div>
+                <div class="product-meta"><span class="category">Аксессуары</span><h4>Очки Wayfarer Classic</h4><p class="price">3 400 ₽</p></div>
+            </article>
+        </div>
+    </section>
+
+    <section id="promo" class="promo-section">
+        <div class="container promo-grid">
+            <div class="promo-image">
+                <img src="img/hero.jpg" alt="Мужская капсула">
+            </div>
+            <div class="promo-content">
+                <span class="subtitle">Специальное предложение</span>
+                <h2>Скидки до 40% на мужскую капсулу</h2>
+                <p>Соберите готовый комплект из костюма, рубашки и аксессуаров по специальной цене до конца недели.</p>
+                <a href="#products" class="btn btn-dark">Забрать со скидкой</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="section container">
+        <div class="section-header">
+            <h2>Мужской журнал</h2>
+            <p>Гид по стилю, уходу за вещами и трендам</p>
+        </div>
+        <div class="blog-grid">
+            <article class="blog-card">
+                <img src="img/coat.jpg" alt="Базовый гардероб">
+                <div class="blog-content">
+                    <span class="date">12 декабря 2026</span>
+                    <h3>Базовый мужской гардероб: 10 главных вещей</h3>
+                    <p>Как собрать универсальный набор одежды, который подойдёт и для офиса, и для выходных.</p>
+                    <a href="#">Читать далее →</a>
+                </div>
+            </article>
+            <article class="blog-card">
+                <img src="img/shirt.jpg" alt="Выбор пиджака">
+                <div class="blog-content">
+                    <span class="date">05 декабря 2026</span>
+                    <h3>Как правильно подобрать пиджак по фигуре</h3>
+                    <p>Разбираем длину рукава, посадку в плечах и выбор ткани на любой сезон.</p>
+                    <a href="#">Читать далее →</a>
+                </div>
+            </article>
+            <article class="blog-card">
+                <img src="img/shoes.jpg" alt="Smart Casual">
+                <div class="blog-content">
+                    <span class="date">28 ноября 2026</span>
+                    <h3>Smart Casual: правила сочетания классики и кроссовок</h3>
+                    <p>Простые советы, которые помогут выглядеть собрано без строгих галстуков.</p>
+                    <a href="#">Читать далее →</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo">TRI-O<span>.</span></a>
+                <p>Интернет-магазин мужской одежды, обуви и аксессуаров. Вёрстка выполнена по заданию 2Р1 на CSS Grid.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="#">О бренде</a></li>
+                    <li><a href="#products">Каталог</a></li>
+                    <li><a href="#promo">Акции</a></li>
+                    <li><a href="#blog">Журнал</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Покупателям</h4>
+                <ul>
+                    <li><a href="#">Доставка и оплата</a></li>
+                    <li><a href="#">Возврат товара</a></li>
+                    <li><a href="#">Таблица размеров</a></li>
+                    <li><a href="#">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Рассылка</h4>
+                <p>Подпишитесь и получите скидку 10% на первый заказ.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Спасибо за подписку!');">
+                    <input type="email" placeholder="Ваш e-mail" required>
+                    <button type="submit">OK</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 TRI-O MEN. Учебный проект (CSS Grid).</p>
+        </div>
